@@ -1,0 +1,24 @@
+local args = {
+	"Glove1"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Gloves"):FireServer(unpack(args))
+local args = {
+	"Glove2"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Gloves"):FireServer(unpack(args))
+local args = {
+	"Glove3"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Gloves"):FireServer(unpack(args))
+local args = {
+	"Glove4"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Gloves"):FireServer(unpack(args))
+local args = {
+	"Glove5"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Gloves"):FireServer(unpack(args))
+local args = {
+	"Glove6"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Gloves"):FireServer(unpack(args))
